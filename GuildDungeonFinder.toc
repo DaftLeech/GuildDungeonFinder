@@ -1,0 +1,8 @@
+## Interface: 11508
+## Title: GuildDungeonFinder
+## Notes: Whisper guildies for dungeons in your level range
+## Author: DaftLeech
+## Version: 1.0.0
+## SavedVariables: GDFDB
+
+GuildDungeonFinder.lua
